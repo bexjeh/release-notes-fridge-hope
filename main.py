@@ -11,7 +11,7 @@ selects the output directory; when it is unset the entry is written to
 
 import os
 
-ENTRY = "v0.9.8 \u2014 Fixed: fridge opened 11 times with nothing inside. Root cause: hope. Wontfix."
+ENTRY = "v0.9.8 \u2014 Fixed: fridge opened 103 times, once for love, twice for revenge, a hundred times for nothing. Root cause: hope. Wontfix."
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
